@@ -16,6 +16,9 @@ export HOMEBREW_PREFIX="/opt/homebrew"
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$PATH:$BUN_INSTALL/bin"
 
+# rust
+export PATH="$HOME/.cargo/bin:$PATH"
+
 # Which plugins would you like to load?
 # Standard plugins can be found in $ZSH/plugins/
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
@@ -55,6 +58,9 @@ _evalcache fnm env --use-on-cd --shell zsh
 
 # bun completions
 [ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
+
+# blood
+export PATH="/Users/mborins/.blood/bin:$PATH"
 
 # Local overrides (machine-specific, not checked in)
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
